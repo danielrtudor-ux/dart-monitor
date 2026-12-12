@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-11T20:45:18.118609+09:00",
+  "generated_at_kst": "2026-12-12T20:58:06.490682+09:00",
   "engine_version": "1.2-ttm",
   "sources": {
     "accounting": "OpenDART",
@@ -46704,17 +46704,19 @@
         "net_income_basis": "parent",
         "accounting_currency": "USD",
         "market_currency": "KRW",
-        "currency_conversion_supported": true,
+        "currency_conversion_supported": false,
         "fx": {
-          "supported": true,
-          "rate_krw_per_usd": 1317.46,
-          "observation_date": "2026-12-04",
-          "as_of": "2026-12-11",
-          "age_days": 7,
+          "supported": false,
+          "rate_krw_per_usd": 1346.51,
+          "observation_date": "2026-09-04",
+          "as_of": "2026-12-12",
+          "age_days": 99,
           "max_age_days": 14,
           "source": "https://fred.stlouisfed.org/series/DEXKOUS",
-          "reason": null,
-          "method": "latest published FRED spot; valuation translation, not historical IFRS translation"
+          "reason": "stale_rate",
+          "method": "latest published FRED spot; valuation translation, not historical IFRS translation",
+          "fallback_reason": "source_unavailable",
+          "retrieval": "reviewed_reference_observation"
         },
         "preferred_shares_outstanding": 0,
         "share_basis": "common outstanding, excluding treasury; aggregate fallback if class not labelled",
@@ -47419,7 +47421,8 @@
       "dcf": null,
       "warnings": [
         "Debt is unknown or accounts are unrecognized; net-cash, EV and DCF suppressed",
-        "Filing receipt or statement basis changed; prior note review was not applied"
+        "Filing receipt or statement basis changed; prior note review was not applied",
+        "Accounting currency differs from KRW or is unknown; market-linked ratios suppressed until verified currency conversion is available"
       ]
     },
     {
