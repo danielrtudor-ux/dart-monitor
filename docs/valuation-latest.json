@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-19T10:35:10.329440+09:00",
+  "generated_at_kst": "2026-12-20T10:28:53.330307+09:00",
   "engine_version": "1.2-ttm",
   "sources": {
     "accounting": "OpenDART",
@@ -46709,8 +46709,8 @@
           "supported": false,
           "rate_krw_per_usd": 1346.51,
           "observation_date": "2026-09-04",
-          "as_of": "2026-12-19",
-          "age_days": 106,
+          "as_of": "2026-12-20",
+          "age_days": 107,
           "max_age_days": 14,
           "source": "https://fred.stlouisfed.org/series/DEXKOUS",
           "reason": "stale_rate",
