@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-27T10:50:27.534870+09:00",
+  "generated_at_kst": "2026-12-28T11:26:15.343539+09:00",
   "engine_version": "1.2-ttm",
   "sources": {
     "accounting": "OpenDART",
@@ -41,13 +41,13 @@
       "industry_code": "20501",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 1011000.0,
+        "price": 998000.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:24+09:00"
+        "traded_at": "2026-12-28T11:26:22+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -571,8 +571,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.439,
-        "adjusted": 0.624,
+        "raw": 0.438,
+        "adjusted": 0.623,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -3666,13 +3666,13 @@
       "industry_code": "14120",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 14690.0,
+        "price": 14930.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": 9000000.0,
-        "market_cap": 132210000000.0,
-        "market_cap_accounting_currency": 132210000000.0,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "market_cap": 134370000000.0,
+        "market_cap_accounting_currency": 134370000000.0,
+        "traded_at": "2026-12-28T11:26:22+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -3716,7 +3716,7 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 2.51,
+        "pe": 2.55,
         "pb": 0.3,
         "ev_to_ebit": null,
         "eps": 5862.0,
@@ -4098,8 +4098,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.13,
-        "adjusted": 0.417,
+        "raw": 0.129,
+        "adjusted": 0.416,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -4120,13 +4120,13 @@
       "industry_code": "64992",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 35600.0,
+        "price": 35150.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:19+09:00"
+        "traded_at": "2026-12-28T11:26:19+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -4714,7 +4714,7 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.535,
+        "raw": 0.534,
         "adjusted": 0.688,
         "used": 0.7,
         "observations": 109,
@@ -4736,13 +4736,13 @@
       "industry_code": "424",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 23350.0,
+        "price": 21800.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:26:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -5266,9 +5266,9 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.563,
-        "adjusted": 0.707,
-        "used": 0.707,
+        "raw": 0.565,
+        "adjusted": 0.708,
+        "used": 0.708,
         "observations": 109,
         "reliable": true
       },
@@ -7901,13 +7901,13 @@
       "industry_code": "49301",
       "security_class_valuation_supported": false,
       "market": {
-        "price": 8330.0,
+        "price": 8360.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": 18330870.0,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:26:22+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -8495,8 +8495,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.405,
-        "adjusted": 0.601,
+        "raw": 0.404,
+        "adjusted": 0.6,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -8518,13 +8518,13 @@
       "industry_code": "303",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 8130.0,
+        "price": 8260.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 8350000.0,
-        "market_cap": 67885500000.0,
-        "market_cap_accounting_currency": 67885500000.0,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "market_cap": 68971000000.0,
+        "market_cap_accounting_currency": 68971000000.0,
+        "traded_at": "2026-12-28T11:26:22+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -8568,7 +8568,7 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 11.82,
+        "pe": 12.01,
         "pb": 0.17,
         "ev_to_ebit": null,
         "eps": 688.0,
@@ -10939,13 +10939,13 @@
       "industry_code": "221",
       "security_class_valuation_supported": false,
       "market": {
-        "price": 3630.0,
+        "price": 3605.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T10:49:02+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -11523,13 +11523,13 @@
       "industry_code": "64992",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 75800.0,
+        "price": 75100.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "traded_at": "2026-12-28T11:27:05+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -12053,8 +12053,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.41,
-        "adjusted": 0.604,
+        "raw": 0.408,
+        "adjusted": 0.603,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -14578,13 +14578,13 @@
       "industry_code": "63991",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 15590.0,
+        "price": 15610.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 17330000.0,
-        "market_cap": 270174700000.0,
-        "market_cap_accounting_currency": 270174700000.0,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "market_cap": 270521300000.0,
+        "market_cap_accounting_currency": 270521300000.0,
+        "traded_at": "2026-12-28T11:26:20+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -14628,14 +14628,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 38.76,
+        "pe": 38.81,
         "pb": 1.16,
-        "ev_to_ebit": 16.01,
+        "ev_to_ebit": 16.03,
         "eps": 402.0,
         "bvps": 13413.0,
         "net_cash_per_share": 410.0,
         "net_cash_pct_market_cap": 0.0263,
-        "ex_net_cash_pe": 37.74,
+        "ex_net_cash_pe": 37.79,
         "operating_margin": 0.298,
         "pretax_margin": 0.2503,
         "net_margin": 0.1264,
@@ -15016,8 +15016,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.266,
-        "adjusted": 0.508,
+        "raw": 0.267,
+        "adjusted": 0.509,
         "used": 0.7,
         "observations": 62,
         "reliable": true
@@ -15068,13 +15068,13 @@
       "industry_code": "65121",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 7720.0,
+        "price": 8020.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:19+09:00"
+        "traded_at": "2026-12-28T11:27:04+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -15478,9 +15478,9 @@
         ]
       },
       "beta": {
-        "raw": 0.581,
-        "adjusted": 0.719,
-        "used": 0.719,
+        "raw": 0.577,
+        "adjusted": 0.716,
+        "used": 0.716,
         "observations": 109,
         "reliable": true
       },
@@ -15504,13 +15504,13 @@
       "industry_code": "631",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 40850.0,
+        "price": 41000.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "traded_at": "2026-12-28T11:27:22+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -16066,9 +16066,9 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.62,
-        "adjusted": 0.745,
-        "used": 0.745,
+        "raw": 0.617,
+        "adjusted": 0.744,
+        "used": 0.744,
         "observations": 109,
         "reliable": true
       },
@@ -16087,13 +16087,13 @@
       "industry_code": "20494",
       "security_class_valuation_supported": false,
       "market": {
-        "price": 28900.0,
+        "price": 27850.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "traded_at": "2026-12-28T11:27:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -16585,9 +16585,9 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.85,
-        "adjusted": 0.899,
-        "used": 0.899,
+        "raw": 0.847,
+        "adjusted": 0.897,
+        "used": 0.897,
         "observations": 109,
         "reliable": true
       },
@@ -16607,13 +16607,13 @@
       "industry_code": "263",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 47400.0,
+        "price": 45000.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:24+09:00"
+        "traded_at": "2026-12-28T11:27:23+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -17137,7 +17137,7 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.271,
+        "raw": 0.27,
         "adjusted": 0.511,
         "used": 0.7,
         "observations": 109,
@@ -19709,13 +19709,13 @@
       "industry_code": "412",
       "security_class_valuation_supported": false,
       "market": {
-        "price": 19830.0,
+        "price": 19720.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "traded_at": "2026-12-28T11:27:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -20256,8 +20256,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.338,
-        "adjusted": 0.557,
+        "raw": 0.337,
+        "adjusted": 0.556,
         "used": 0.7,
         "observations": 71,
         "reliable": true
@@ -20277,13 +20277,13 @@
       "industry_code": "46510",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 23350.0,
+        "price": 24150.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:27:22+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -20839,9 +20839,9 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 1.087,
-        "adjusted": 1.058,
-        "used": 1.058,
+        "raw": 1.092,
+        "adjusted": 1.061,
+        "used": 1.061,
         "observations": 109,
         "reliable": true
       },
@@ -20860,13 +20860,13 @@
       "industry_code": "14112",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 1804.0,
+        "price": 1795.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": 44282310.0,
-        "market_cap": 79885287240.0,
-        "market_cap_accounting_currency": 79885287240.0,
-        "traded_at": "2026-12-24T20:20:24+09:00"
+        "market_cap": 79486746450.0,
+        "market_cap_accounting_currency": 79486746450.0,
+        "traded_at": "2026-12-28T11:27:23+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -20910,14 +20910,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 5.34,
+        "pe": 5.32,
         "pb": 0.28,
-        "ev_to_ebit": 3.46,
+        "ev_to_ebit": 3.42,
         "eps": 338.0,
         "bvps": 6341.0,
         "net_cash_per_share": 834.0,
-        "net_cash_pct_market_cap": 0.4625,
-        "ex_net_cash_pe": 2.87,
+        "net_cash_pct_market_cap": 0.4648,
+        "ex_net_cash_pe": 2.85,
         "operating_margin": 0.0507,
         "pretax_margin": 0.0742,
         "net_margin": 0.061,
@@ -21298,8 +21298,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.28,
-        "adjusted": 0.518,
+        "raw": 0.278,
+        "adjusted": 0.516,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -21327,13 +21327,13 @@
       "industry_code": "10211",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 24550.0,
+        "price": 24450.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "traded_at": "2026-12-28T11:28:06+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -21921,8 +21921,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.396,
-        "adjusted": 0.596,
+        "raw": 0.395,
+        "adjusted": 0.594,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -24865,13 +24865,13 @@
       "industry_code": "2629",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 11020.0,
+        "price": 10900.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": 47816236.0,
-        "market_cap": 526934920720.0,
-        "market_cap_accounting_currency": 526934920720.0,
-        "traded_at": "2026-12-24T20:20:24+09:00"
+        "market_cap": 521196972400.0,
+        "market_cap_accounting_currency": 521196972400.0,
+        "traded_at": "2026-12-28T11:27:23+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -24921,7 +24921,7 @@
         "eps": null,
         "bvps": null,
         "net_cash_per_share": -9128.0,
-        "net_cash_pct_market_cap": -0.8284,
+        "net_cash_pct_market_cap": -0.8375,
         "ex_net_cash_pe": null,
         "operating_margin": 0.0359,
         "pretax_margin": 0.0112,
@@ -25491,14 +25491,14 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.399,
-        "adjusted": 0.597,
+        "raw": 0.397,
+        "adjusted": 0.596,
         "used": 0.7,
         "observations": 70,
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.0561,
+        "wacc": 0.056,
         "cost_of_equity": 0.077,
         "pre_tax_cost_of_debt": 0.045,
         "tax_rate": 0.24,
@@ -25521,13 +25521,13 @@
       "industry_code": "303",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 3490.0,
+        "price": 3415.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 26715757.0,
-        "market_cap": 93237991930.0,
-        "market_cap_accounting_currency": 93237991930.0,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "market_cap": 91234310155.0,
+        "market_cap_accounting_currency": 91234310155.0,
+        "traded_at": "2026-12-28T11:28:15+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -25572,12 +25572,12 @@
       },
       "ratios": {
         "pe": null,
-        "pb": 0.23,
-        "ev_to_ebit": 8.82,
+        "pb": 0.22,
+        "ev_to_ebit": 8.79,
         "eps": -792.0,
         "bvps": 15410.0,
         "net_cash_per_share": -14691.0,
-        "net_cash_pct_market_cap": -4.2093,
+        "net_cash_pct_market_cap": -4.3018,
         "ex_net_cash_pe": null,
         "operating_margin": 0.0311,
         "pretax_margin": -0.0008,
@@ -26186,7 +26186,7 @@
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.0394,
+        "wacc": 0.0393,
         "cost_of_equity": 0.0912,
         "pre_tax_cost_of_debt": 0.045,
         "tax_rate": 0.3124,
@@ -29661,13 +29661,13 @@
       "industry_code": "64992",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 7430.0,
+        "price": 7310.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": 21707286.0,
-        "market_cap": 161285134980.0,
-        "market_cap_accounting_currency": 161285134980.0,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "market_cap": 158680260660.0,
+        "market_cap_accounting_currency": 158680260660.0,
+        "traded_at": "2026-12-28T11:28:11+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -29711,14 +29711,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 4.43,
-        "pb": 0.19,
-        "ev_to_ebit": 8.23,
+        "pe": 4.36,
+        "pb": 0.18,
+        "ev_to_ebit": 8.22,
         "eps": 1678.0,
         "bvps": 40155.0,
         "net_cash_per_share": -21781.0,
-        "net_cash_pct_market_cap": -2.9315,
-        "ex_net_cash_pe": 24.82,
+        "net_cash_pct_market_cap": -2.9796,
+        "ex_net_cash_pe": 24.75,
         "operating_margin": 0.0324,
         "pretax_margin": 0.0214,
         "net_margin": 0.0124,
@@ -30191,15 +30191,15 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.786,
-        "adjusted": 0.857,
-        "used": 0.857,
+        "raw": 0.784,
+        "adjusted": 0.855,
+        "used": 0.855,
         "observations": 109,
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.0596,
-        "cost_of_equity": 0.0864,
+        "wacc": 0.0595,
+        "cost_of_equity": 0.0863,
         "pre_tax_cost_of_debt": 0.045,
         "tax_rate": 0.3587,
         "risk_free_rate": 0.035,
@@ -30221,13 +30221,13 @@
       "industry_code": "85669",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 2080.0,
+        "price": 2115.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:19+09:00"
+        "traded_at": "2026-12-28T11:28:03+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -30799,8 +30799,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.416,
-        "adjusted": 0.609,
+        "raw": 0.413,
+        "adjusted": 0.607,
         "used": 0.7,
         "observations": 23,
         "reliable": false
@@ -30818,13 +30818,13 @@
       "industry_code": "64121",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 21800.0,
+        "price": 22100.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:28:18+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -33478,13 +33478,13 @@
       "industry_code": "2050",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 280000.0,
+        "price": 290000.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:27:22+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -34040,9 +34040,9 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.698,
-        "adjusted": 0.797,
-        "used": 0.797,
+        "raw": 0.696,
+        "adjusted": 0.796,
+        "used": 0.796,
         "observations": 101,
         "reliable": true
       },
@@ -34061,13 +34061,13 @@
       "industry_code": "64992",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 16350.0,
+        "price": 16290.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": 156978407.0,
-        "market_cap": 2566596954450.0,
-        "market_cap_accounting_currency": 2566596954450.0,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "market_cap": 2557178250030.0,
+        "market_cap_accounting_currency": 2557178250030.0,
+        "traded_at": "2026-12-28T11:28:19+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -34111,7 +34111,7 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 5.99,
+        "pe": 5.97,
         "pb": 0.4,
         "ev_to_ebit": null,
         "eps": 2729.0,
@@ -34531,7 +34531,7 @@
         ]
       },
       "beta": {
-        "raw": 0.409,
+        "raw": 0.408,
         "adjusted": 0.604,
         "used": 0.7,
         "observations": 109,
@@ -34554,13 +34554,13 @@
       "industry_code": "20501",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 1840.0,
+        "price": 1812.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:20+09:00"
+        "traded_at": "2026-12-28T11:28:18+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -35057,8 +35057,8 @@
       },
       "beta": {
         "raw": 0.716,
-        "adjusted": 0.81,
-        "used": 0.81,
+        "adjusted": 0.809,
+        "used": 0.809,
         "observations": 109,
         "reliable": true
       },
@@ -35075,13 +35075,13 @@
       "industry_code": "28202",
       "security_class_valuation_supported": false,
       "market": {
-        "price": 183100.0,
+        "price": 183900.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:28:23+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -35574,8 +35574,8 @@
       },
       "beta": {
         "raw": 1.029,
-        "adjusted": 1.019,
-        "used": 1.019,
+        "adjusted": 1.02,
+        "used": 1.02,
         "observations": 109,
         "reliable": true
       },
@@ -35595,13 +35595,13 @@
       "industry_code": "20111",
       "security_class_valuation_supported": false,
       "market": {
-        "price": 22450.0,
+        "price": 22250.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:26+09:00"
+        "traded_at": "2026-12-28T11:28:24+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -36157,8 +36157,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.335,
-        "adjusted": 0.554,
+        "raw": 0.333,
+        "adjusted": 0.553,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -36179,13 +36179,13 @@
       "industry_code": "64992",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 155500.0,
+        "price": 153700.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:25+09:00"
+        "traded_at": "2026-12-28T11:28:24+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -36677,9 +36677,9 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.883,
-        "adjusted": 0.922,
-        "used": 0.922,
+        "raw": 0.88,
+        "adjusted": 0.92,
+        "used": 0.92,
         "observations": 109,
         "reliable": true
       },
@@ -36699,13 +36699,13 @@
       "industry_code": "63120",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 30850.0,
+        "price": 31250.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": 442471669.0,
-        "market_cap": 13650250988650.0,
-        "market_cap_accounting_currency": 13650250988650.0,
-        "traded_at": "2026-12-24T20:20:25+09:00"
+        "market_cap": 13827239656250.0,
+        "market_cap_accounting_currency": 13827239656250.0,
+        "traded_at": "2026-12-28T11:29:15+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -36749,14 +36749,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 35.86,
-        "pb": 1.15,
-        "ev_to_ebit": 11.48,
+        "pe": 36.32,
+        "pb": 1.17,
+        "ev_to_ebit": 11.68,
         "eps": 860.0,
         "bvps": 26712.0,
         "net_cash_per_share": 14535.0,
-        "net_cash_pct_market_cap": 0.4711,
-        "ex_net_cash_pe": 27.31,
+        "net_cash_pct_market_cap": 0.4651,
+        "ex_net_cash_pe": 27.78,
         "operating_margin": 0.1053,
         "pretax_margin": 0.0945,
         "net_margin": 0.0437,
@@ -37268,7 +37268,7 @@
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.073,
+        "wacc": 0.0731,
         "cost_of_equity": 0.0795,
         "pre_tax_cost_of_debt": 0.045,
         "tax_rate": 0.1524,
@@ -37280,23 +37280,23 @@
         "method": "5-year FCFF proxy DCF",
         "scenarios": {
           "bear": {
-            "value_per_share": 29074.0,
-            "enterprise_value": 9611269886579.0,
-            "wacc": 0.088,
+            "value_per_share": 29048.0,
+            "enterprise_value": 9599652328402.0,
+            "wacc": 0.0881,
             "initial_growth": 0.0401,
             "terminal_growth": 0.005
           },
           "base": {
-            "value_per_share": 39350.0,
-            "enterprise_value": 14158039849940.0,
-            "wacc": 0.073,
+            "value_per_share": 39295.0,
+            "enterprise_value": 14133569312401.0,
+            "wacc": 0.0731,
             "initial_growth": 0.0601,
             "terminal_growth": 0.015
           },
           "bull": {
-            "value_per_share": 51963.0,
-            "enterprise_value": 19738934674985.0,
-            "wacc": 0.063,
+            "value_per_share": 51859.0,
+            "enterprise_value": 19692942522613.0,
+            "wacc": 0.0631,
             "initial_growth": 0.0801,
             "terminal_growth": 0.02
           }
@@ -37315,13 +37315,13 @@
       "industry_code": "26221",
       "security_class_valuation_supported": false,
       "market": {
-        "price": 240500.0,
+        "price": 241000.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:25+09:00"
+        "traded_at": "2026-12-28T11:29:23+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -38037,7 +38037,7 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 1.072,
+        "raw": 1.071,
         "adjusted": 1.048,
         "used": 1.048,
         "observations": 109,
@@ -38059,13 +38059,13 @@
       "industry_code": "64992",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 85900.0,
+        "price": 86700.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:29:11+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -42123,13 +42123,13 @@
       "industry_code": "64992",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 30150.0,
+        "price": 30300.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "traded_at": "2026-12-28T11:28:58+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -42593,7 +42593,7 @@
         ]
       },
       "beta": {
-        "raw": 0.299,
+        "raw": 0.3,
         "adjusted": 0.531,
         "used": 0.7,
         "observations": 94,
@@ -42616,13 +42616,13 @@
       "industry_code": "75320",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 99200.0,
+        "price": 99800.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:26+09:00"
+        "traded_at": "2026-12-28T11:29:24+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -43114,7 +43114,7 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.02,
+        "raw": 0.021,
         "adjusted": 0.344,
         "used": 0.7,
         "observations": 109,
@@ -43141,7 +43141,7 @@
         "shares_used": 10401041.0,
         "market_cap": 56581663040.0,
         "market_cap_accounting_currency": 56581663040.0,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "traded_at": "2026-12-28T11:29:07+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -43633,7 +43633,7 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 1.114,
+        "raw": 1.115,
         "adjusted": 1.077,
         "used": 1.077,
         "observations": 109,
@@ -43687,13 +43687,13 @@
       "industry_code": "2629",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 12270.0,
+        "price": 11680.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 60038299.0,
-        "market_cap": 736669928730.0,
-        "market_cap_accounting_currency": 736669928730.0,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "market_cap": 701247332320.0,
+        "market_cap_accounting_currency": 701247332320.0,
+        "traded_at": "2026-12-28T11:29:20+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -43737,14 +43737,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 21.16,
-        "pb": 3.59,
-        "ev_to_ebit": 24.07,
+        "pe": 20.15,
+        "pb": 3.41,
+        "ev_to_ebit": 22.99,
         "eps": 580.0,
         "bvps": 3422.0,
         "net_cash_per_share": -856.0,
-        "net_cash_pct_market_cap": -0.0698,
-        "ex_net_cash_pe": 21.16,
+        "net_cash_pct_market_cap": -0.0733,
+        "ex_net_cash_pe": 20.15,
         "operating_margin": 0.2888,
         "pretax_margin": 0.2865,
         "net_margin": 0.3071,
@@ -44253,15 +44253,15 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 1.272,
-        "adjusted": 1.182,
-        "used": 1.182,
+        "raw": 1.269,
+        "adjusted": 1.18,
+        "used": 1.18,
         "observations": 67,
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.1009,
-        "cost_of_equity": 0.1059,
+        "wacc": 0.1006,
+        "cost_of_equity": 0.1058,
         "pre_tax_cost_of_debt": 0.045,
         "tax_rate": 0.053,
         "risk_free_rate": 0.035,
@@ -44272,23 +44272,23 @@
         "method": "5-year FCFF proxy DCF",
         "scenarios": {
           "bear": {
-            "value_per_share": 268.0,
-            "enterprise_value": 67508403332.0,
-            "wacc": 0.1159,
+            "value_per_share": 271.0,
+            "enterprise_value": 67694191817.0,
+            "wacc": 0.1156,
             "initial_growth": 0.1,
             "terminal_growth": 0.005
           },
           "base": {
-            "value_per_share": 638.0,
-            "enterprise_value": 89726710775.0,
-            "wacc": 0.1009,
+            "value_per_share": 643.0,
+            "enterprise_value": 90045271738.0,
+            "wacc": 0.1006,
             "initial_growth": 0.12,
             "terminal_growth": 0.015
           },
           "bull": {
-            "value_per_share": 950.0,
-            "enterprise_value": 108458635759.0,
-            "wacc": 0.0909,
+            "value_per_share": 958.0,
+            "enterprise_value": 108924385852.0,
+            "wacc": 0.0906,
             "initial_growth": 0.12,
             "terminal_growth": 0.02
           }
@@ -44305,13 +44305,13 @@
       "industry_code": "1012",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 2665.0,
+        "price": 2670.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 106187182.0,
-        "market_cap": 282988840030.0,
-        "market_cap_accounting_currency": 282988840030.0,
-        "traded_at": "2026-12-24T20:20:20+09:00"
+        "market_cap": 283519775940.0,
+        "market_cap_accounting_currency": 283519775940.0,
+        "traded_at": "2026-12-28T11:29:20+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -44355,14 +44355,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 12.56,
+        "pe": 12.58,
         "pb": 0.82,
-        "ev_to_ebit": 15.17,
+        "ev_to_ebit": 15.19,
         "eps": 212.0,
         "bvps": 3261.0,
         "net_cash_per_share": -2595.0,
-        "net_cash_pct_market_cap": -0.9737,
-        "ex_net_cash_pe": 12.56,
+        "net_cash_pct_market_cap": -0.9719,
+        "ex_net_cash_pe": 12.58,
         "operating_margin": 0.0249,
         "pretax_margin": 0.0167,
         "net_margin": 0.0153,
@@ -44896,13 +44896,13 @@
       "industry_code": "64992",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 12510.0,
+        "price": 12150.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 103850281.0,
-        "market_cap": 1299167015310.0,
-        "market_cap_accounting_currency": 1299167015310.0,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "market_cap": 1261780914150.0,
+        "market_cap_accounting_currency": 1261780914150.0,
+        "traded_at": "2026-12-28T11:29:58+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -44946,14 +44946,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 5.14,
-        "pb": 0.39,
-        "ev_to_ebit": 13.25,
+        "pe": 4.99,
+        "pb": 0.38,
+        "ev_to_ebit": 13.21,
         "eps": 2433.0,
         "bvps": 32094.0,
         "net_cash_per_share": -78049.0,
-        "net_cash_pct_market_cap": -6.2389,
-        "ex_net_cash_pe": 17.47,
+        "net_cash_pct_market_cap": -6.4238,
+        "ex_net_cash_pe": 17.32,
         "operating_margin": 0.0621,
         "pretax_margin": 0.0418,
         "net_margin": 0.0367,
@@ -45465,7 +45465,7 @@
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.0528,
+        "wacc": 0.0527,
         "cost_of_equity": 0.0844,
         "pre_tax_cost_of_debt": 0.045,
         "tax_rate": 0.1477,
@@ -45488,13 +45488,13 @@
       "industry_code": "50112",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 5350.0,
+        "price": 5290.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "traded_at": "2026-12-28T11:29:20+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -46020,7 +46020,7 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.517,
+        "raw": 0.516,
         "adjusted": 0.676,
         "used": 0.7,
         "observations": 109,
@@ -46041,13 +46041,13 @@
       "industry_code": "30121",
       "security_class_valuation_supported": false,
       "market": {
-        "price": 166500.0,
+        "price": 161000.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "traded_at": "2026-12-28T11:29:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -46667,7 +46667,7 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.784,
+        "raw": 0.783,
         "adjusted": 0.855,
         "used": 0.855,
         "observations": 109,
@@ -46689,13 +46689,13 @@
       "industry_code": "29241",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 48600.0,
+        "price": 49050.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "traded_at": "2026-12-28T11:30:20+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -46709,8 +46709,8 @@
           "supported": false,
           "rate_krw_per_usd": 1346.51,
           "observation_date": "2026-09-04",
-          "as_of": "2026-12-27",
-          "age_days": 114,
+          "as_of": "2026-12-28",
+          "age_days": 115,
           "max_age_days": 14,
           "source": "https://fred.stlouisfed.org/series/DEXKOUS",
           "reason": "stale_rate",
@@ -47434,13 +47434,13 @@
       "industry_code": "242",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 55100.0,
+        "price": 55200.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:30:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -48060,9 +48060,9 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.728,
-        "adjusted": 0.818,
-        "used": 0.818,
+        "raw": 0.727,
+        "adjusted": 0.817,
+        "used": 0.817,
         "observations": 109,
         "reliable": true
       },
@@ -52852,13 +52852,13 @@
       "industry_code": "201",
       "security_class_valuation_supported": false,
       "market": {
-        "price": 41850.0,
+        "price": 43100.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "traded_at": "2026-12-28T11:30:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -53414,8 +53414,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.517,
-        "adjusted": 0.677,
+        "raw": 0.515,
+        "adjusted": 0.675,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -53436,13 +53436,13 @@
       "industry_code": "715",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 188700.0,
+        "price": 186600.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:29:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -53987,13 +53987,13 @@
       "industry_code": "64992",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 62800.0,
+        "price": 61600.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:30:22+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -54581,8 +54581,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.474,
-        "adjusted": 0.647,
+        "raw": 0.471,
+        "adjusted": 0.646,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -54603,13 +54603,13 @@
       "industry_code": "108",
       "security_class_valuation_supported": false,
       "market": {
-        "price": 31350.0,
+        "price": 31400.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:25+09:00"
+        "traded_at": "2026-12-28T11:30:24+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -55197,8 +55197,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.362,
-        "adjusted": 0.573,
+        "raw": 0.361,
+        "adjusted": 0.572,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -55219,13 +55219,13 @@
       "industry_code": "105",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 10820.0,
+        "price": 10740.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:24+09:00"
+        "traded_at": "2026-12-28T11:30:55+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -55749,8 +55749,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.273,
-        "adjusted": 0.513,
+        "raw": 0.272,
+        "adjusted": 0.512,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -55770,13 +55770,13 @@
       "industry_code": "64992",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 44650.0,
+        "price": 42800.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": 14896066.0,
-        "market_cap": 665109346900.0,
-        "market_cap_accounting_currency": 665109346900.0,
-        "traded_at": "2026-12-24T20:20:20+09:00"
+        "market_cap": 637551624800.0,
+        "market_cap_accounting_currency": 637551624800.0,
+        "traded_at": "2026-12-28T11:30:19+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -55820,14 +55820,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 9.67,
-        "pb": 0.47,
-        "ev_to_ebit": 3.04,
+        "pe": 9.27,
+        "pb": 0.45,
+        "ev_to_ebit": 2.93,
         "eps": 4616.0,
         "bvps": 94665.0,
         "net_cash_per_share": 63543.0,
-        "net_cash_pct_market_cap": 1.4231,
-        "ex_net_cash_pe": 11.97,
+        "net_cash_pct_market_cap": 1.4847,
+        "ex_net_cash_pe": 11.57,
         "operating_margin": 0.1261,
         "pretax_margin": 0.1113,
         "net_margin": 0.068,
@@ -56252,8 +56252,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.244,
-        "adjusted": 0.494,
+        "raw": 0.242,
+        "adjusted": 0.492,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -56282,13 +56282,13 @@
       "industry_code": "221",
       "security_class_valuation_supported": false,
       "market": {
-        "price": 4385.0,
+        "price": 4380.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:20+09:00"
+        "traded_at": "2026-12-28T10:00:30+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -56876,7 +56876,7 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.241,
+        "raw": 0.24,
         "adjusted": 0.491,
         "used": 0.7,
         "observations": 109,
@@ -56898,13 +56898,13 @@
       "industry_code": "493",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 71800.0,
+        "price": 71900.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:20+09:00"
+        "traded_at": "2026-12-28T11:31:14+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -57461,7 +57461,7 @@
       },
       "beta": {
         "raw": 0.299,
-        "adjusted": 0.531,
+        "adjusted": 0.53,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -57481,13 +57481,13 @@
       "industry_code": "64992",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 3510.0,
+        "price": 3465.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:24+09:00"
+        "traded_at": "2026-12-28T11:31:15+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -58043,8 +58043,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.52,
-        "adjusted": 0.679,
+        "raw": 0.518,
+        "adjusted": 0.677,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -58065,13 +58065,13 @@
       "industry_code": "35200",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 152600.0,
+        "price": 151300.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "traded_at": "2026-12-28T11:31:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -58691,8 +58691,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.179,
-        "adjusted": 0.45,
+        "raw": 0.178,
+        "adjusted": 0.449,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -58712,13 +58712,13 @@
       "industry_code": "241",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 132400.0,
+        "price": 130200.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": 4019085.0,
-        "market_cap": 532126854000.0,
-        "market_cap_accounting_currency": 532126854000.0,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "market_cap": 523284867000.0,
+        "market_cap_accounting_currency": 523284867000.0,
+        "traded_at": "2026-12-28T11:31:20+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -58762,14 +58762,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 5.5,
+        "pe": 5.41,
         "pb": 0.23,
-        "ev_to_ebit": 16.94,
+        "ev_to_ebit": 16.89,
         "eps": 24070.0,
         "bvps": 576700.0,
         "net_cash_per_share": -511066.0,
-        "net_cash_pct_market_cap": -3.86,
-        "ex_net_cash_pe": 13.44,
+        "net_cash_pct_market_cap": -3.9252,
+        "ex_net_cash_pe": 13.35,
         "operating_margin": 0.0269,
         "pretax_margin": 0.0225,
         "net_margin": 0.0154,
@@ -59274,14 +59274,14 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.435,
-        "adjusted": 0.622,
+        "raw": 0.434,
+        "adjusted": 0.621,
         "used": 0.7,
         "observations": 109,
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.0456,
+        "wacc": 0.0455,
         "cost_of_equity": 0.077,
         "pre_tax_cost_of_debt": 0.0423,
         "tax_rate": 0.34,
@@ -59304,13 +59304,13 @@
       "industry_code": "46800",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 8350.0,
+        "price": 8400.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:24+09:00"
+        "traded_at": "2026-12-28T11:31:23+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -59951,13 +59951,13 @@
       "industry_code": "715",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 13790.0,
+        "price": 13720.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": 22691660.0,
-        "market_cap": 312917991400.0,
-        "market_cap_accounting_currency": 312917991400.0,
-        "traded_at": "2026-12-24T20:20:25+09:00"
+        "market_cap": 311329575200.0,
+        "market_cap_accounting_currency": 311329575200.0,
+        "traded_at": "2026-12-28T11:31:24+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -60001,14 +60001,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 6.46,
+        "pe": 6.42,
         "pb": 0.47,
-        "ev_to_ebit": 8.49,
+        "ev_to_ebit": 8.47,
         "eps": 2136.0,
         "bvps": 29424.0,
         "net_cash_per_share": -14298.0,
-        "net_cash_pct_market_cap": -1.0369,
-        "ex_net_cash_pe": 6.46,
+        "net_cash_pct_market_cap": -1.0422,
+        "ex_net_cash_pe": 6.42,
         "operating_margin": 0.0581,
         "pretax_margin": 0.0537,
         "net_margin": 0.0375,
@@ -60610,7 +60610,7 @@
       },
       "beta": {
         "raw": 0.217,
-        "adjusted": 0.476,
+        "adjusted": 0.475,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -60638,13 +60638,13 @@
       "industry_code": "58221",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 18240.0,
+        "price": 18440.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 12535148.0,
-        "market_cap": 228641099520.0,
-        "market_cap_accounting_currency": 228641099520.0,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "market_cap": 231148129120.0,
+        "market_cap_accounting_currency": 231148129120.0,
+        "traded_at": "2026-12-28T11:31:22+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -60688,8 +60688,8 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 12.64,
-        "pb": 1.53,
+        "pe": 12.78,
+        "pb": 1.54,
         "ev_to_ebit": null,
         "eps": 1443.0,
         "bvps": 11937.0,
@@ -61071,8 +61071,8 @@
       },
       "beta": {
         "raw": 0.947,
-        "adjusted": 0.964,
-        "used": 0.964,
+        "adjusted": 0.965,
+        "used": 0.965,
         "observations": 109,
         "reliable": true
       },
@@ -61093,13 +61093,13 @@
       "industry_code": "231",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 2720.0,
+        "price": 2725.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:24+09:00"
+        "traded_at": "2026-12-28T11:31:22+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -61659,8 +61659,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.159,
-        "adjusted": 0.436,
+        "raw": 0.164,
+        "adjusted": 0.44,
         "used": 0.7,
         "observations": 21,
         "reliable": false
@@ -61678,13 +61678,13 @@
       "industry_code": "27191",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 44950.0,
+        "price": 44550.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": 8208884.0,
-        "market_cap": 368989335800.0,
-        "market_cap_accounting_currency": 368989335800.0,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "market_cap": 365705782200.0,
+        "market_cap_accounting_currency": 365705782200.0,
+        "traded_at": "2026-12-28T11:31:20+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -61728,14 +61728,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 20.29,
+        "pe": 20.11,
         "pb": 0.66,
-        "ev_to_ebit": 8.26,
+        "ev_to_ebit": 8.22,
         "eps": 2215.0,
         "bvps": 67861.0,
         "net_cash_per_share": -28488.0,
-        "net_cash_pct_market_cap": -0.6338,
-        "ex_net_cash_pe": 20.29,
+        "net_cash_pct_market_cap": -0.6395,
+        "ex_net_cash_pe": 20.11,
         "operating_margin": 0.2096,
         "pretax_margin": 0.0925,
         "net_margin": 0.0516,
@@ -62240,14 +62240,14 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.344,
+        "raw": 0.343,
         "adjusted": 0.56,
         "used": 0.7,
         "observations": 109,
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.0563,
+        "wacc": 0.0562,
         "cost_of_equity": 0.077,
         "pre_tax_cost_of_debt": 0.045,
         "tax_rate": 0.2937,
@@ -62259,23 +62259,23 @@
         "method": "5-year FCFF proxy DCF",
         "scenarios": {
           "bear": {
-            "value_per_share": 2386.0,
-            "enterprise_value": 253438768704.0,
-            "wacc": 0.0713,
+            "value_per_share": 2432.0,
+            "enterprise_value": 253820171207.0,
+            "wacc": 0.0712,
             "initial_growth": -0.0289,
             "terminal_growth": 0.005
           },
           "base": {
-            "value_per_share": 22499.0,
-            "enterprise_value": 418541911333.0,
-            "wacc": 0.0563,
+            "value_per_share": 22622.0,
+            "enterprise_value": 419556037216.0,
+            "wacc": 0.0562,
             "initial_growth": -0.0089,
             "terminal_growth": 0.015
           },
           "bull": {
-            "value_per_share": 54302.0,
-            "enterprise_value": 679610951453.0,
-            "wacc": 0.0463,
+            "value_per_share": 54618.0,
+            "enterprise_value": 682203799140.0,
+            "wacc": 0.0462,
             "initial_growth": 0.0111,
             "terminal_growth": 0.02
           }
@@ -62292,13 +62292,13 @@
       "industry_code": "262",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 24550.0,
+        "price": 24050.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 16190993.0,
-        "market_cap": 397488878150.0,
-        "market_cap_accounting_currency": 397488878150.0,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "market_cap": 389393381650.0,
+        "market_cap_accounting_currency": 389393381650.0,
+        "traded_at": "2026-12-28T11:31:22+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -62342,14 +62342,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 6.66,
-        "pb": 1.09,
-        "ev_to_ebit": 3.28,
+        "pe": 6.52,
+        "pb": 1.07,
+        "ev_to_ebit": 3.16,
         "eps": 3688.0,
         "bvps": 22478.0,
         "net_cash_per_share": 10846.0,
-        "net_cash_pct_market_cap": 0.4418,
-        "ex_net_cash_pe": 3.72,
+        "net_cash_pct_market_cap": 0.451,
+        "ex_net_cash_pe": 3.58,
         "operating_margin": 0.2216,
         "pretax_margin": 0.2461,
         "net_margin": 0.1957,
@@ -62870,14 +62870,14 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.868,
-        "adjusted": 0.912,
-        "used": 0.912,
+        "raw": 0.867,
+        "adjusted": 0.911,
+        "used": 0.911,
         "observations": 109,
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.0857,
+        "wacc": 0.0855,
         "cost_of_equity": 0.0897,
         "pre_tax_cost_of_debt": 0.045,
         "tax_rate": 0.2668,
@@ -62889,23 +62889,23 @@
         "method": "5-year FCFF proxy DCF",
         "scenarios": {
           "bear": {
-            "value_per_share": 44367.0,
-            "enterprise_value": 542742450350.0,
-            "wacc": 0.1007,
+            "value_per_share": 44437.0,
+            "enterprise_value": 543882281708.0,
+            "wacc": 0.1005,
             "initial_growth": 0.0246,
             "terminal_growth": 0.005
           },
           "base": {
-            "value_per_share": 57534.0,
-            "enterprise_value": 755930396884.0,
-            "wacc": 0.0857,
+            "value_per_share": 57667.0,
+            "enterprise_value": 758081908747.0,
+            "wacc": 0.0855,
             "initial_growth": 0.0446,
             "terminal_growth": 0.015
           },
           "bull": {
-            "value_per_share": 72079.0,
-            "enterprise_value": 991430608855.0,
-            "wacc": 0.0757,
+            "value_per_share": 72301.0,
+            "enterprise_value": 995017552106.0,
+            "wacc": 0.0755,
             "initial_growth": 0.0646,
             "terminal_growth": 0.02
           }
@@ -62922,13 +62922,13 @@
       "industry_code": "352",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 4805.0,
+        "price": 4785.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "traded_at": "2026-12-28T11:32:02+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -63554,13 +63554,13 @@
       "industry_code": "71600",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 14780.0,
+        "price": 14740.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 8713433.0,
-        "market_cap": 128784539740.0,
-        "market_cap_accounting_currency": 128784539740.0,
-        "traded_at": "2026-12-24T20:20:19+09:00"
+        "market_cap": 128436002420.0,
+        "market_cap_accounting_currency": 128436002420.0,
+        "traded_at": "2026-12-28T11:32:14+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -63604,14 +63604,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 2.81,
+        "pe": 2.8,
         "pb": 0.32,
         "ev_to_ebit": 3.61,
         "eps": 5265.0,
         "bvps": 45694.0,
         "net_cash_per_share": 21140.0,
-        "net_cash_pct_market_cap": 1.4303,
-        "ex_net_cash_pe": 9.67,
+        "net_cash_pct_market_cap": 1.4342,
+        "ex_net_cash_pe": 9.66,
         "operating_margin": 0.1223,
         "pretax_margin": 0.1235,
         "net_margin": 0.094,
@@ -64114,13 +64114,13 @@
       "industry_code": "303",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 12770.0,
+        "price": 13110.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:26+09:00"
+        "traded_at": "2026-12-28T11:31:25+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -64565,8 +64565,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.369,
-        "adjusted": 0.577,
+        "raw": 0.371,
+        "adjusted": 0.578,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -64584,13 +64584,13 @@
       "industry_code": "2811",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 13930.0,
+        "price": 13960.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 7551658.0,
-        "market_cap": 105194595940.0,
-        "market_cap_accounting_currency": 105194595940.0,
-        "traded_at": "2026-12-24T20:20:24+09:00"
+        "market_cap": 105421145680.0,
+        "market_cap_accounting_currency": 105421145680.0,
+        "traded_at": "2026-12-28T11:32:16+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -64634,14 +64634,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 4.35,
+        "pe": 4.36,
         "pb": 0.24,
-        "ev_to_ebit": 3.85,
+        "ev_to_ebit": 3.86,
         "eps": 3202.0,
         "bvps": 57217.0,
         "net_cash_per_share": 5285.0,
-        "net_cash_pct_market_cap": 0.3794,
-        "ex_net_cash_pe": 3.64,
+        "net_cash_pct_market_cap": 0.3786,
+        "ex_net_cash_pe": 3.65,
         "operating_margin": 0.0457,
         "pretax_margin": 0.0673,
         "net_margin": 0.047,
@@ -65147,14 +65147,14 @@
       },
       "beta": {
         "raw": 0.799,
-        "adjusted": 0.865,
-        "used": 0.865,
+        "adjusted": 0.866,
+        "used": 0.866,
         "observations": 109,
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.0817,
-        "cost_of_equity": 0.0869,
+        "wacc": 0.0818,
+        "cost_of_equity": 0.087,
         "pre_tax_cost_of_debt": 0.045,
         "tax_rate": 0.203,
         "risk_free_rate": 0.035,
@@ -65177,13 +65177,13 @@
       "industry_code": "478",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 5390.0,
+        "price": 5340.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:32:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -65728,13 +65728,13 @@
       "industry_code": "27219",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 21700.0,
+        "price": 21400.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "traded_at": "2026-12-28T11:32:19+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -66258,8 +66258,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.352,
-        "adjusted": 0.566,
+        "raw": 0.353,
+        "adjusted": 0.567,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -66277,13 +66277,13 @@
       "industry_code": "212",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 17740.0,
+        "price": 18750.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 26737464.0,
-        "market_cap": 474322611360.0,
-        "market_cap_accounting_currency": 474322611360.0,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "market_cap": 501327450000.0,
+        "market_cap_accounting_currency": 501327450000.0,
+        "traded_at": "2026-12-28T11:32:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -66328,7 +66328,7 @@
       },
       "ratios": {
         "pe": null,
-        "pb": 1.43,
+        "pb": 1.52,
         "ev_to_ebit": null,
         "eps": -3488.0,
         "bvps": 12371.0,
@@ -66857,9 +66857,9 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 1.048,
-        "adjusted": 1.032,
-        "used": 1.032,
+        "raw": 1.044,
+        "adjusted": 1.03,
+        "used": 1.03,
         "observations": 97,
         "reliable": true
       },
@@ -66879,13 +66879,13 @@
       "industry_code": "58221",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 49150.0,
+        "price": 49900.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "traded_at": "2026-12-28T11:32:20+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -67462,13 +67462,13 @@
       "industry_code": "715",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 12850.0,
+        "price": 12865.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:23+09:00"
+        "traded_at": "2026-12-28T11:32:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -68024,8 +68024,8 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.111,
-        "adjusted": 0.404,
+        "raw": 0.098,
+        "adjusted": 0.396,
         "used": 0.7,
         "observations": 109,
         "reliable": true
@@ -68046,13 +68046,13 @@
       "industry_code": "64201",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 7860.0,
+        "price": 7810.0,
         "exchange": "KOSPI",
         "benchmark_index": "KOSPI",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:21+09:00"
+        "traded_at": "2026-12-28T11:32:20+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -68576,7 +68576,7 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.369,
+        "raw": 0.368,
         "adjusted": 0.577,
         "used": 0.7,
         "observations": 109,
@@ -68597,13 +68597,13 @@
       "industry_code": "63112",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 176800.0,
+        "price": 179100.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": null,
         "market_cap": null,
         "market_cap_accounting_currency": null,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "traded_at": "2026-12-28T11:32:21+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -69116,13 +69116,13 @@
       "industry_code": "58221",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 75000.0,
+        "price": 77000.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 8678929.0,
-        "market_cap": 650919675000.0,
-        "market_cap_accounting_currency": 650919675000.0,
-        "traded_at": "2026-12-24T20:20:20+09:00"
+        "market_cap": 668277533000.0,
+        "market_cap_accounting_currency": 668277533000.0,
+        "traded_at": "2026-12-28T11:33:03+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -69166,14 +69166,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 54.29,
-        "pb": 9.66,
-        "ev_to_ebit": 47.62,
+        "pe": 55.74,
+        "pb": 9.92,
+        "ev_to_ebit": 48.96,
         "eps": 1381.0,
         "bvps": 7763.0,
         "net_cash_per_share": 4048.0,
-        "net_cash_pct_market_cap": 0.054,
-        "ex_net_cash_pe": 51.36,
+        "net_cash_pct_market_cap": 0.0526,
+        "ex_net_cash_pe": 52.81,
         "operating_margin": 0.2314,
         "pretax_margin": 0.2338,
         "net_margin": 0.2146,
@@ -69614,15 +69614,15 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.781,
-        "adjusted": 0.853,
-        "used": 0.853,
+        "raw": 0.788,
+        "adjusted": 0.858,
+        "used": 0.858,
         "observations": 109,
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.0856,
-        "cost_of_equity": 0.0862,
+        "wacc": 0.086,
+        "cost_of_equity": 0.0865,
         "pre_tax_cost_of_debt": 0.045,
         "tax_rate": 0.0532,
         "risk_free_rate": 0.035,
@@ -69633,23 +69633,23 @@
         "method": "5-year FCFF proxy DCF",
         "scenarios": {
           "bear": {
-            "value_per_share": 11737.0,
-            "enterprise_value": 66737152841.0,
-            "wacc": 0.1006,
+            "value_per_share": 11705.0,
+            "enterprise_value": 66456950425.0,
+            "wacc": 0.101,
             "initial_growth": 0.0596,
             "terminal_growth": 0.005
           },
           "base": {
-            "value_per_share": 14766.0,
-            "enterprise_value": 93022822657.0,
-            "wacc": 0.0856,
+            "value_per_share": 14705.0,
+            "enterprise_value": 92495086217.0,
+            "wacc": 0.086,
             "initial_growth": 0.0796,
             "terminal_growth": 0.015
           },
           "bull": {
-            "value_per_share": 18111.0,
-            "enterprise_value": 122051067814.0,
-            "wacc": 0.0756,
+            "value_per_share": 18010.0,
+            "enterprise_value": 121173221990.0,
+            "wacc": 0.076,
             "initial_growth": 0.0996,
             "terminal_growth": 0.02
           }
@@ -69666,13 +69666,13 @@
       "industry_code": "20423",
       "security_class_valuation_supported": true,
       "market": {
-        "price": 111600.0,
+        "price": 107300.0,
         "exchange": "KOSDAQ",
         "benchmark_index": "KOSDAQ",
         "shares_used": 10680000.0,
-        "market_cap": 1191888000000.0,
-        "market_cap_accounting_currency": 1191888000000.0,
-        "traded_at": "2026-12-24T20:20:22+09:00"
+        "market_cap": 1145964000000.0,
+        "market_cap_accounting_currency": 1145964000000.0,
+        "traded_at": "2026-12-28T11:32:20+09:00"
       },
       "financial_basis": {
         "latest_balance_sheet": "2026 Q3",
@@ -69716,14 +69716,14 @@
         "cash_review_status": "unreviewed"
       },
       "ratios": {
-        "pe": 20.54,
-        "pb": 4.34,
-        "ev_to_ebit": 13.94,
+        "pe": 19.75,
+        "pb": 4.17,
+        "ev_to_ebit": 13.49,
         "eps": 5432.0,
         "bvps": 25720.0,
         "net_cash_per_share": -16528.0,
-        "net_cash_pct_market_cap": -0.1481,
-        "ex_net_cash_pe": 21.51,
+        "net_cash_pct_market_cap": -0.154,
+        "ex_net_cash_pe": 20.72,
         "operating_margin": 0.1221,
         "pretax_margin": 0.1054,
         "net_margin": 0.0786,
@@ -70260,15 +70260,15 @@
         "hybrid_candidates": []
       },
       "beta": {
-        "raw": 0.882,
-        "adjusted": 0.921,
-        "used": 0.921,
+        "raw": 0.88,
+        "adjusted": 0.92,
+        "used": 0.92,
         "observations": 109,
         "reliable": true
       },
       "wacc": {
-        "wacc": 0.0804,
-        "cost_of_equity": 0.0903,
+        "wacc": 0.0801,
+        "cost_of_equity": 0.0902,
         "pre_tax_cost_of_debt": 0.045,
         "tax_rate": 0.2574,
         "risk_free_rate": 0.035,
@@ -70279,23 +70279,23 @@
         "method": "5-year FCFF proxy DCF",
         "scenarios": {
           "bear": {
-            "value_per_share": 3414.0,
-            "enterprise_value": 269146487798.0,
-            "wacc": 0.0954,
+            "value_per_share": 3499.0,
+            "enterprise_value": 270053885171.0,
+            "wacc": 0.0951,
             "initial_growth": 0.1,
             "terminal_growth": 0.005
           },
           "base": {
-            "value_per_share": 14090.0,
-            "enterprise_value": 383167513680.0,
-            "wacc": 0.0804,
+            "value_per_share": 14257.0,
+            "enterprise_value": 384951735673.0,
+            "wacc": 0.0801,
             "initial_growth": 0.12,
             "terminal_growth": 0.015
           },
           "bull": {
-            "value_per_share": 24658.0,
-            "enterprise_value": 496031810940.0,
-            "wacc": 0.0704,
+            "value_per_share": 24938.0,
+            "enterprise_value": 499025639972.0,
+            "wacc": 0.0701,
             "initial_growth": 0.12,
             "terminal_growth": 0.02
           }
